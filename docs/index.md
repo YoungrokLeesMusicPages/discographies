@@ -19,6 +19,7 @@ recording variants.
 - [Rudolf Serkin](Rudolf%20Serkin/)
 - [Walter Gieseking](Walter%20Gieseking/)
 - [Wilhelm Backhaus](Wilhelm%20Backhaus/)
+- [Wolfgang Schneiderhan](Wolfgang%20Schneiderhan/)
 - [Zino Francescatti](Zino%20Francescatti/)
 
 ## Styling
