@@ -16,6 +16,7 @@ recording variants.
 - [János Starker](J%C3%A1nos%20Starker/)
 - [Julius Katchen](Julius%20Katchen/)
 - [Lili Kraus](Lili%20Kraus/)
+- [Nathan Milstein](Nathan%20Milstein/)
 - [Pierre Fournier](Pierre%20Fournier/)
 - [Robert Casadesus](Robert%20Casadesus/)
 - [Rudolf Serkin](Rudolf%20Serkin/)
