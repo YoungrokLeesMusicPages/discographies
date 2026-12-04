@@ -9,6 +9,7 @@ recording variants.
 
 ## Discographies
 
+- [Budapest String Quartet](Budapest%20String%20Quartet/)
 - [Camille Maurane](Camille%20Maurane/)
 - [Friedrich Gulda](Friedrich%20Gulda/)
 - [György Sebök](Gy%C3%B6rgy%20Seb%C3%B6k/)
