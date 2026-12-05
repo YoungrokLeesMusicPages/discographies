@@ -11,6 +11,7 @@ recording variants.
 
 - [Budapest String Quartet](Budapest%20String%20Quartet/)
 - [Camille Maurane](Camille%20Maurane/)
+- [Enrico Mainardi](Enrico%20Mainardi/)
 - [Friedrich Gulda](Friedrich%20Gulda/)
 - [György Sebök](Gy%C3%B6rgy%20Seb%C3%B6k/)
 - [Helmut Walcha](Helmut%20Walcha/)
