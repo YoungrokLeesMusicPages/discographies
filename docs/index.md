@@ -15,6 +15,7 @@ recording variants.
 - [Friedrich Gulda](Friedrich%20Gulda/)
 - [György Sebök](Gy%C3%B6rgy%20Seb%C3%B6k/)
 - [Helmut Walcha](Helmut%20Walcha/)
+- [Jacques Thibaud](Jacques%20Thibaud/)
 - [János Starker](J%C3%A1nos%20Starker/)
 - [Johanna Martzy](Johanna%20Martzy/)
 - [Julius Katchen](Julius%20Katchen/)
