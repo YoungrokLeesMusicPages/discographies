@@ -7,29 +7,55 @@ Each discography page keeps source provenance, editorial notes, composer
 indexes, per-work tables, and anchors for linking to individual works and
 recording variants.
 
-The [complete Discographies directory](https://twirl.github.io/Discographies/) also covers archives from other sources.
+The [complete Discographies directory](https://twirl.github.io/Discographies/) also lists discographies from other sources.
 
-## Discographies
+[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [M](#letter-m) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
-- [Budapest String Quartet](Budapest%20String%20Quartet/)
-- [Camille Maurane](Camille%20Maurane/)
-- [Enrico Mainardi](Enrico%20Mainardi/)
-- [Friedrich Gulda](Friedrich%20Gulda/)
-- [György Sebök](Gy%C3%B6rgy%20Seb%C3%B6k/)
-- [Helmut Walcha](Helmut%20Walcha/)
-- [Jacques Thibaud](Jacques%20Thibaud/)
-- [János Starker](J%C3%A1nos%20Starker/)
-- [Johanna Martzy](Johanna%20Martzy/)
-- [Julius Katchen](Julius%20Katchen/)
-- [Lili Kraus](Lili%20Kraus/)
-- [Nathan Milstein](Nathan%20Milstein/)
-- [Pierre Fournier](Pierre%20Fournier/)
-- [Robert Casadesus](Robert%20Casadesus/)
-- [Rudolf Serkin](Rudolf%20Serkin/)
-- [Walter Gieseking](Walter%20Gieseking/)
-- [Wilhelm Backhaus](Wilhelm%20Backhaus/)
-- [Wolfgang Schneiderhan](Wolfgang%20Schneiderhan/)
-- [Zino Francescatti](Zino%20Francescatti/)
+## B {#letter-b}
+
+- [Wilhelm Backhaus](Wilhelm%20Backhaus/) — **Preserved here**
+- [Budapest String Quartet](Budapest%20String%20Quartet/) — **Preserved here**
+
+## C {#letter-c}
+
+- [Robert Casadesus](Robert%20Casadesus/) — **Preserved here**
+
+## F {#letter-f}
+
+- [Pierre Fournier](Pierre%20Fournier/) — **Preserved here**
+- [Zino Francescatti](Zino%20Francescatti/) — **Preserved here**
+
+## G {#letter-g}
+
+- [Walter Gieseking](Walter%20Gieseking/) — **Preserved here**
+- [Friedrich Gulda](Friedrich%20Gulda/) — **Preserved here** · **External source** · [Classical Pianists](https://classical-pianists.net/x/friedrich-gulda/recordings/)
+
+## K {#letter-k}
+
+- [Julius Katchen](Julius%20Katchen/) — **Preserved here** · **External source** · [Pianist Discography](https://www.pianistdiscography.com/discography/pianist.php?PIANIST=24)
+- [Lili Kraus](Lili%20Kraus/) — **Preserved here**
+
+## M {#letter-m}
+
+- [Enrico Mainardi](Enrico%20Mainardi/) — **Preserved here**
+- [Johanna Martzy](Johanna%20Martzy/) — **Preserved here**
+- [Camille Maurane](Camille%20Maurane/) — **Preserved here**
+- [Nathan Milstein](Nathan%20Milstein/) — **Preserved here**
+
+## S {#letter-s}
+
+- [Wolfgang Schneiderhan](Wolfgang%20Schneiderhan/) — **Preserved here**
+- [György Sebök](Gy%C3%B6rgy%20Seb%C3%B6k/) — **Preserved here**
+- [Rudolf Serkin](Rudolf%20Serkin/) — **Preserved here**
+- [János Starker](J%C3%A1nos%20Starker/) — **Preserved here**
+
+## T {#letter-t}
+
+- [Jacques Thibaud](Jacques%20Thibaud/) — **Preserved here**
+
+## W {#letter-w}
+
+- [Helmut Walcha](Helmut%20Walcha/) — **Preserved here**
 
 ## Styling
 
