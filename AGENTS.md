@@ -1,5 +1,10 @@
 # Repository Instructions
 
+## Companion Archive
+
+- This repository preserves Youngrok LEE's discographies. Discographies from other sources belong in [twirl/Discographies](https://github.com/twirl/Discographies).
+- Keep the public landing page linked to the [complete discography directory](https://twirl.github.io/Discographies/). When publishing a new artist here, add its direct GitHub Pages URL to the complete directory as part of the same publication.
+
 ## Goal
 
 Preserve and publish Youngrok LEE's discographies as clean, machine-readable

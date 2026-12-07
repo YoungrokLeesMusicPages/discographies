@@ -7,6 +7,8 @@ Each discography page keeps source provenance, editorial notes, composer
 indexes, per-work tables, and anchors for linking to individual works and
 recording variants.
 
+The [complete Discographies directory](https://twirl.github.io/Discographies/) also covers archives from other sources.
+
 ## Discographies
 
 - [Budapest String Quartet](Budapest%20String%20Quartet/)
