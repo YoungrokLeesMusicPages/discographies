@@ -47,6 +47,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 - [Wolfgang Schneiderhan](Wolfgang%20Schneiderhan/) — **Preserved here**
 - [György Sebök](Gy%C3%B6rgy%20Seb%C3%B6k/) — **Preserved here**
 - [Rudolf Serkin](Rudolf%20Serkin/) — **Preserved here**
+- [Cesare Siepi](Cesare%20Siepi/) — **Preserved here**
 - [János Starker](J%C3%A1nos%20Starker/) — **Preserved here**
 
 ## T {#letter-t}
