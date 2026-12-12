@@ -9,7 +9,7 @@ recording variants.
 
 The [complete Discographies directory](https://twirl.github.io/Discographies/) also lists discographies from other sources.
 
-[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [M](#letter-m) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ## B {#letter-b}
 
@@ -42,6 +42,10 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 - [Johanna Martzy](Johanna%20Martzy/) — **Preserved here**
 - [Camille Maurane](Camille%20Maurane/) — **Preserved here**
 - [Nathan Milstein](Nathan%20Milstein/) — **Preserved here**
+
+## N {#letter-n}
+
+- [Birgit Nilsson](Birgit%20Nilsson/) — **Preserved here**
 
 ## S {#letter-s}
 
