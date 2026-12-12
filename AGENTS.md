@@ -165,6 +165,18 @@ Producer/Engineer ; James Walker/Gil Went(monaural), James Brown(stereo)
 - Normalize source note markers such as `Note ]` and `NB ]` to `**Note**:`.
 - Use `**Notes**:` only when combining multiple note sentences under one label.
 
+## Release links
+
+- For CD and LP entries, link the catalog number to an official page from the
+  record label or publisher that identifies the exact edition.
+- If the publisher has closed or its release page has disappeared, look for a
+  Wayback Machine capture of the publisher's own page and verify the edition
+  there before linking it.
+- Leave the catalog number or label name as plain text if no official page can
+  be verified. Exclude third-party release listings, reviews, stores,
+  discographies, and search links from release entries.
+- Preserve source and attribution links where they document the discography.
+
 ## Source Preservation
 
 Each artist file should preserve or summarize public source context when useful:
@@ -174,7 +186,7 @@ Each artist file should preserve or summarize public source context when useful:
 - Introductory caveats and scope notes.
 - Acknowledgements, contribution notes, bibliography/source lists, and footer
   notes.
-- Links worth migrating, especially jacket-image links and source references.
+- Source references and jacket-image links that meet the release-link rules.
 - Rights notice and contact spelling.
 
 Never preserve private local filesystem paths in public content.
