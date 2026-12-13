@@ -42,6 +42,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 - [Johanna Martzy](Johanna%20Martzy/) — **Preserved here**
 - [Camille Maurane](Camille%20Maurane/) — **Preserved here**
 - [Nathan Milstein](Nathan%20Milstein/) — **Preserved here**
+- [Erica Morini](Erica%20Morini/) — **Preserved here**
 
 ## N {#letter-n}
 
