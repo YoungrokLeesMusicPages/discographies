@@ -19,6 +19,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 ## C {#letter-c}
 
 - [Robert Casadesus](Robert%20Casadesus/) — **Preserved here**
+- [André Cluytens](Andr%C3%A9%20Cluytens/) — **Preserved here**
 - [Fernando Corena](Fernando%20Corena/) — **Preserved here**
 
 ## F {#letter-f}
