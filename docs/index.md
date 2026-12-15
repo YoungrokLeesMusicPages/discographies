@@ -26,6 +26,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 
 - [Pierre Fournier](Pierre%20Fournier/) — **Preserved here**
 - [Zino Francescatti](Zino%20Francescatti/) — **Preserved here**
+- [Wilhelm Furtwängler](Wilhelm%20Furtw%C3%A4ngler/) — **Preserved here**
 
 ## G {#letter-g}
 
