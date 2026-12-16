@@ -9,7 +9,7 @@ recording variants.
 
 The [complete Discographies directory](https://twirl.github.io/Discographies/) also lists discographies from other sources.
 
-[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ## B {#letter-b}
 
@@ -32,6 +32,10 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 
 - [Walter Gieseking](Walter%20Gieseking/) — **Preserved here**
 - [Friedrich Gulda](Friedrich%20Gulda/) — **Preserved here** · **External source** · [Classical Pianists](https://classical-pianists.net/x/friedrich-gulda/recordings/)
+
+## H {#letter-h}
+
+- [Ernst Haefliger](Ernst%20Haefliger/) — **Preserved here**
 
 ## K {#letter-k}
 
