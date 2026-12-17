@@ -21,6 +21,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 - [Robert Casadesus](Robert%20Casadesus/) — **Preserved here**
 - [André Cluytens](Andr%C3%A9%20Cluytens/) — **Preserved here**
 - [Fernando Corena](Fernando%20Corena/) — **Preserved here**
+- [Alfred Cortot](Alfred%20Cortot/) — **Preserved here** · **External source** · [Alfred Cortot Archives](https://www.cortotarchives.org/recordings)
 
 ## F {#letter-f}
 
