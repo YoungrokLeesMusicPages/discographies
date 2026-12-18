@@ -6,7 +6,7 @@
 
 Created March 16, 2004. Last updated April 3, 2016.
 
-- This discography is based on my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) and [Cortot discography](https://lee.classite.com/music/Cortot/discography-cortot.htm). However, mine cannot but be imperfect because my source is much restricted. I have little information on his recordings of acoustic and tape era, and many releases by Nimbus, Klavier, Arkadia, etc. Any information will be welcomed. (Recording data not in this page, broadcast recording, or other rare CDs...)
+- This discography is based on my [Casals Trio discography](../Casals%20Trio/) and [Cortot discography](https://lee.classite.com/music/Cortot/discography-cortot.htm). However, mine cannot but be imperfect because my source is much restricted. I have little information on his recordings of acoustic and tape era, and many releases by Nimbus, Klavier, Arkadia, etc. Any information will be welcomed. (Recording data not in this page, broadcast recording, or other rare CDs...)
 
 - Japanese CD issues; EMI TOCE..., London POCL..., KI..., DG POCG... UCCG..., Archiv POCA..., Philips PHCP..., Sony 25DC..., SRCR..., BMG BVCC..., Testament UCCN... Warner WPCC...
 
@@ -123,13 +123,13 @@ W: [Wagner](#wagner) - [Wieniawski](#wieniawski)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1"></a>1 | 19th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) also. |  |
+| <a id="beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1"></a>1 | 19th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](../Casals%20Trio/#beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1) also. |  |
 
 ### <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a"></a>[¶](#beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a) **10 Variations on a theme by 'Ich bin der Schneider Kakadu' for piano, violin, and violoncello in G major, Op. 121a**
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1"></a>1 | 6th Jul. 1926, Kingsway Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) also. |  |
+| <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1"></a>1 | 6th Jul. 1926, Kingsway Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](../Casals%20Trio/#beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1) also. |  |
 
 ### <a id="beethoven-romance-no-2-in-f-major-op-50"></a>[¶](#beethoven-romance-no-2-in-f-major-op-50) **Romance No. 2 in F major, Op. 50**
 
@@ -149,7 +149,7 @@ W: [Wagner](#wagner) - [Wieniawski](#wieniawski)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-rec-1"></a>1 | 10, 11th May 1929, Palau de la Musica Catalana, Barcelona | **With**: Pablo Casals (vc) / [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) / Orquesta Pau Casals, Barcelona<br>**Note**: See my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) also. |  |
+| <a id="brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-rec-1"></a>1 | 10, 11th May 1929, Palau de la Musica Catalana, Barcelona | **With**: Pablo Casals (vc) / [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) / Orquesta Pau Casals, Barcelona<br>**Note**: See my [Casals Trio discography](../Casals%20Trio/#brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-rec-1) also. |  |
 
 ### <a id="brahms-waltz-no-15-in-a-flat-major-op-39-arr-hochstein"></a>[¶](#brahms-waltz-no-15-in-a-flat-major-op-39-arr-hochstein) **Waltz No. 15 in A flat major, Op. 39 (arr. Hochstein)**
 
@@ -352,7 +352,7 @@ W: [Wagner](#wagner) - [Wieniawski](#wieniawski)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1"></a>1 | 20th Jun. 1927, Large Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) also. |  |
+| <a id="haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1"></a>1 | 20th Jun. 1927, Large Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](../Casals%20Trio/#haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1) also. |  |
 
 ## <a id="haydn-wood"></a>[¶](#haydn-wood) Haydn Wood
 
@@ -430,7 +430,7 @@ W: [Wagner](#wagner) - [Wieniawski](#wieniawski)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1"></a>1 | 20, 21st Jun. 1927, Large Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) also. |  |
+| <a id="mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1"></a>1 | 20, 21st Jun. 1927, Large Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](../Casals%20Trio/#mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1) also. |  |
 
 ## <a id="mouret-jean-joseph"></a>[¶](#mouret-jean-joseph) Mouret, Jean-Joseph
 
@@ -616,7 +616,7 @@ W: [Wagner](#wagner) - [Wieniawski](#wieniawski)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1"></a>1 | 5, 6th Jul. 1926, Kingsway Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) also. |  |
+| <a id="schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1"></a>1 | 5, 6th Jul. 1926, Kingsway Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](../Casals%20Trio/#schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1) also. |  |
 
 ### <a id="schubert-moment-musicaux-no-3-in-f-minor-d-780-3-arr-kreisler"></a>[¶](#schubert-moment-musicaux-no-3-in-f-minor-d-780-3-arr-kreisler) **Moment Musicaux No. 3 in f minor, D. 780-3 (arr. Kreisler)**
 
@@ -642,7 +642,7 @@ W: [Wagner](#wagner) - [Wieniawski](#wieniawski)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1"></a>1 | 15, 18th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](https://lee.classite.com/music/Casals/discography-casalstrio.htm) also. |  |
+| <a id="schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1"></a>1 | 15, 18th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: [Alfred Cortot](https://lee.classite.com/music/Cortot/discography-cortot.htm) (p), Pablo Casals (vc)<br>**Note**: See my [Casals Trio discography](../Casals%20Trio/#schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1) also. |  |
 
 ### <a id="schumann-traumerei-from-kinderszenen"></a>[¶](#schumann-traumerei-from-kinderszenen) **Traumerei (from 'Kinderszenen')**
 

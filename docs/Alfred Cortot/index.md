@@ -151,7 +151,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1"></a>1 | 19th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](https://web.archive.org/web/20190313192301/http://lee.classite.com/music/Casals/discography-casalstrio.htm). |  |
+| <a id="beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1"></a>1 | 19th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1). |  |
 
 <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a"></a>
 
@@ -159,7 +159,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1"></a>1 | 6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](https://web.archive.org/web/20190313192301/http://lee.classite.com/music/Casals/discography-casalstrio.htm). |  |
+| <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1"></a>1 | 6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1). |  |
 
 <a id="beethoven-piano-sonata-no-8-in-c-minor-op-13-pathetique"></a>
 
@@ -227,7 +227,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-conducting-rec-1"></a>1 | 10,11th May 1929, Palau de la Musica Catalana, Barcelona | **With**: Jacques Thibaud(vn), Pablo Casals(vc) / Orquesta Pau Casals, Barcelona<br>**Note**: See [Lee’s Casals Trio discography](https://web.archive.org/web/20190313192301/http://lee.classite.com/music/Casals/discography-casalstrio.htm). |  |
+| <a id="brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-conducting-rec-1"></a>1 | 10,11th May 1929, Palau de la Musica Catalana, Barcelona | **With**: Jacques Thibaud(vn), Pablo Casals(vc) / Orquesta Pau Casals, Barcelona<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-rec-1). |  |
 
 <a id="brahms-wiegenlied-op-49-4-arr-cortot"></a>
 
@@ -827,7 +827,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1"></a>1 | 20th Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](https://web.archive.org/web/20190313192301/http://lee.classite.com/music/Casals/discography-casalstrio.htm). |  |
+| <a id="haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1"></a>1 | 20th Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1). |  |
 
 <a id="liszt"></a>
 
@@ -933,7 +933,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1"></a>1 | 20, 21st Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](https://web.archive.org/web/20190313192301/http://lee.classite.com/music/Casals/discography-casalstrio.htm). |  |
+| <a id="mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1"></a>1 | 20, 21st Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1). |  |
 
 <a id="mendelssohn-variations-serieuse-op-54"></a>
 
@@ -1089,7 +1089,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1"></a>1 | 5,6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](https://web.archive.org/web/20190313192301/http://lee.classite.com/music/Casals/discography-casalstrio.htm). |  |
+| <a id="schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1"></a>1 | 5,6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1). |  |
 
 <a id="schubert-impromptus-in-b-flat-major-d-935-3"></a>
 
@@ -1151,7 +1151,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1"></a>1 | 15,18th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](https://web.archive.org/web/20190313192301/http://lee.classite.com/music/Casals/discography-casalstrio.htm). |  |
+| <a id="schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1"></a>1 | 15,18th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1). |  |
 
 <a id="schumann-carnaval-op-9"></a>
 
