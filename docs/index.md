@@ -9,7 +9,7 @@ recording variants.
 
 The [complete Discographies directory](https://twirl.github.io/Discographies/) also lists discographies from other sources.
 
-[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ## B {#letter-b}
 
@@ -23,6 +23,10 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 - [André Cluytens](Andr%C3%A9%20Cluytens/) — **Preserved here**
 - [Fernando Corena](Fernando%20Corena/) — **Preserved here**
 - [Alfred Cortot](Alfred%20Cortot/) — **Preserved here** · **External source** · [Alfred Cortot Archives](https://www.cortotarchives.org/recordings)
+
+## D {#letter-d}
+
+- [Gioconda de Vito](Gioconda%20de%20Vito/) — **Preserved here**
 
 ## F {#letter-f}
 
