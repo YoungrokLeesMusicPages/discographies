@@ -9,7 +9,7 @@ recording variants.
 
 The [complete Discographies directory](https://twirl.github.io/Discographies/) also lists discographies from other sources.
 
-[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ## B {#letter-b}
 
@@ -47,6 +47,10 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 
 - [Julius Katchen](Julius%20Katchen/) — **Preserved here** · **External source** · [Pianist Discography](https://www.pianistdiscography.com/discography/pianist.php?PIANIST=24)
 - [Lili Kraus](Lili%20Kraus/) — **Preserved here**
+
+## L {#letter-l}
+
+- [Dinu Lipatti](Dinu%20Lipatti/) — **Preserved here** · **External source** · [Mark Ainley’s chronological recording catalogue](https://www.dinulipatti.org/inregistrarile-in-ordine-cronologica-ro-a273)
 
 ## M {#letter-m}
 
