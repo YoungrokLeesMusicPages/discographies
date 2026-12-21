@@ -10,6 +10,20 @@
 Preserve and publish Youngrok LEE's discographies as clean, machine-readable
 Markdown while retaining source provenance and editorial context.
 
+## Preservation Scope
+
+- Reconcile against Youngrok LEE's original material for faithful transcription.
+- Preserve the source's recording entries, factual claims, uncertainties,
+  omissions and original editorial notes. Limit changes to typography, Markdown
+  structure and the verification of official publisher links for listed releases.
+- Do not supplement the preserved discography with additional recordings,
+  releases, factual corrections or research notes from other catalogues or later
+  publications. Report any observed discrepancies to the user during review.
+- Link independently compiled or subsequently updated discographies from
+  `docs/index.md` and the complete directory, alongside the preserved artist
+  entry. Retain the original attribution and references already present in the
+  source.
+
 ## Markdown Structure
 
 - Publish from the `docs` directory for GitHub Pages.

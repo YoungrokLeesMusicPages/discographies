@@ -9,6 +9,7 @@ The project is intended as an archival reference for discography data collected,
 ## Scope
 
 - Preserve Youngrok Lee's discography materials.
+- Preserve the recording and release information as compiled, including its uncertainties. Other discographies and later research are linked from the index.
 - Publish the materials in a durable, reviewable repository format.
 - Keep attribution and reuse terms visible with the published data.
 

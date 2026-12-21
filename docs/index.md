@@ -30,6 +30,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 
 ## F {#letter-f}
 
+- [Edwin Fischer](Edwin%20Fischer/) — **Preserved here** · **External sources** · [Roger Smithson’s chronological discography](https://www.thepianofiles.com/edwin-fischer-discography/) · [Classical Pianists](https://classical-pianists.net/vii-b/edwin-fischer/recordings/)
 - [Pierre Fournier](Pierre%20Fournier/) — **Preserved here**
 - [Zino Francescatti](Zino%20Francescatti/) — **Preserved here**
 - [Wilhelm Furtwängler](Wilhelm%20Furtw%C3%A4ngler/) — **Preserved here**
