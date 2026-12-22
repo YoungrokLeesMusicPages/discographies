@@ -2,14 +2,14 @@
 
 Created 23 September 2002. Last updated 6 May 2016. [Youngrok LEE’s original discography](https://web.archive.org/web/20220808190155/https://lee.classite.com/music/Corena/discography-corena.htm)
 
-Lee welcomes additions from broadcasts and rare CDs or LPs. His coverage of omnibus releases was still in progress.
+This discography is imperfect because my sources are limited. I welcome recording data not on this page, broadcast recordings, and information on rare CDs or LPs. I am still working on the coverage of omnibus releases.
 
 - Japanese issues include Toshiba-EMI, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony SRCR, BMG BVCC, Warner WPCC, Musical Note Domesti and Altus.
 - Korean releases include Oasis OE (EMI), Seong-Eum DG RG and Decca RD, and Sony JC KJCK (tape), KJCL (LP) and CCK (CD).
 - Country codes include DE (Germany), FR (France), IT (Italy), AU (Australia), NZ (New Zealand), JP (Japan), KR (Korea), ARG (Argentina) and SA (South Africa). AS means electronically processed stereo.
-- Jacket references accompany catalog numbers where available. Lee excludes labels including Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
+- Jacket references accompany catalog numbers where available. I excluded issues from labels including Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
 
-Lee thanks Edward F. Durbeck III for discographical information and Mikrokosmos for hosting. [Mikrokosmos](http://www.mikrokosmos.com/)
+I thank Edward F. Durbeck III for discographical information and Mikrokosmos for hosting. [Mikrokosmos](http://www.mikrokosmos.com/)
 
 **Composer index**
 
@@ -625,7 +625,7 @@ W: [Wolf-Ferrari](#wolf-ferrari)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="verdi-un-ballo-in-maschera-rec-1"></a>1 | 10~12th Jul. 1960, & 27th Jun.~9th Jul. 1961, L'accademia di Santa Cecilia, Roma | **As**: Samuel<br>**With**: Carlo Bergonzi(Riccardo), Cornell MacNeil(Renato), [Birgit Nilsson](https://web.archive.org/web/20220808190155/https://lee.classite.com/music/Nilsson/discography-nilsson.htm)(Amelia), Giulietta Simionato(Ulrica), Sylvia Stahlman(Oscar), Tom Krause(Silvano), Libero Arbace(Tom), Blando Giusti(Un giudice), Piero De Palma(Un giudice), Vittorio Pandano(Un servo d'Amelia) / Georg Solti / Coro e Orchestra dell'Accademia di Santa Cecilia, Rome<br>Producer/Engineer ; John Culshaw, Christopher Raeburn, Ray Minshull/Roy Wallace<br>**Note**: Lee attributes the split session to Jussi Björling’s death in September 1960. Lee could not confirm a report that Björling withdrew from the role of Riccardo over Solti’s tempos. | **LP**: Decca MET 215~17(3 set) / SET 215~17(3 set), London A 4356(3 set) / OSA 1328(3 set)<br>**CD**: Decca 425 655-2(2 set) |
+| <a id="verdi-un-ballo-in-maschera-rec-1"></a>1 | 10~12th Jul. 1960, & 27th Jun.~9th Jul. 1961, L'accademia di Santa Cecilia, Roma | **As**: Samuel<br>**With**: Carlo Bergonzi(Riccardo), Cornell MacNeil(Renato), [Birgit Nilsson](https://web.archive.org/web/20220808190155/https://lee.classite.com/music/Nilsson/discography-nilsson.htm)(Amelia), Giulietta Simionato(Ulrica), Sylvia Stahlman(Oscar), Tom Krause(Silvano), Libero Arbace(Tom), Blando Giusti(Un giudice), Piero De Palma(Un giudice), Vittorio Pandano(Un servo d'Amelia) / Georg Solti / Coro e Orchestra dell'Accademia di Santa Cecilia, Rome<br>Producer/Engineer ; John Culshaw, Christopher Raeburn, Ray Minshull/Roy Wallace<br>**Note**: The reason the session was divided into two parts was the death of Jussi Björling in September 1960. I heard he withdrew from the role of Riccardo because he was not fond of Solti’s tempos, but this is uncertain. | **LP**: Decca MET 215~17(3 set) / SET 215~17(3 set), London A 4356(3 set) / OSA 1328(3 set)<br>**CD**: Decca 425 655-2(2 set) |
 
 <a id="verdi-falstaff"></a>
 
@@ -723,14 +723,14 @@ W: [Wolf-Ferrari](#wolf-ferrari)
 
 **References listed by Youngrok LEE**
 
-Lee used his own records, online retailers and labels, and Philip Stuart’s *1929–2009 Decca Complete Recordings*. [Allmusic.com](http://www.allmusic.com) · [USA](http://www.amazon.com) · [Germany](http://www.amazon.de) · [France](http://www.amazon.fr) · [Japanese](http://www.amazon.co.jp) · [Japanese HMV](http://www.hmv.co.jp/) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [EMI Korea](http://www.emi.co.kr) · [DG](http://www.dgclassics.com) · [Sony Classical](http://www.sonyclassical.com) · [Decca & Philips](http://www.deccaclassics.com) · [Naxos](http://www.naxos.com) · [Music & Arts](http://www.musicandarts.com) · [Andante](http://www.andante.com) · [The Arkivmusic](http://www.arkivmusic.com/classical/main.jsp;jsessionid=7161A2602199E0D142A0C7D48311B361)
+I used my own records, online retailers and labels, and Philip Stuart’s *1929–2009 Decca Complete Recordings*. [Allmusic.com](http://www.allmusic.com) · [USA](http://www.amazon.com) · [Germany](http://www.amazon.de) · [France](http://www.amazon.fr) · [Japanese](http://www.amazon.co.jp) · [Japanese HMV](http://www.hmv.co.jp/) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [EMI Korea](http://www.emi.co.kr) · [DG](http://www.dgclassics.com) · [Sony Classical](http://www.sonyclassical.com) · [Decca & Philips](http://www.deccaclassics.com) · [Naxos](http://www.naxos.com) · [Music & Arts](http://www.musicandarts.com) · [Andante](http://www.andante.com) · [The Arkivmusic](http://www.arkivmusic.com/classical/main.jsp;jsessionid=7161A2602199E0D142A0C7D48311B361)
 
-Lee also consulted LP dealers’ catalogs. [A Classical Records](http://www.classicalrecords.com/) · [Around and Around Records](http://www.purbeckweb.co.uk/lp/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [LPeshop](http://www.lpeshop.co.kr) · [LP Gallery](http://www.lpgallery.co.kr) · [LP King](http://www.lpking.co.kr) · [Mikrokosmos](http://www.mikrokosmos.com)
+I also consulted LP dealers’ catalogs. [A Classical Records](http://www.classicalrecords.com/) · [Around and Around Records](http://www.purbeckweb.co.uk/lp/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [LPeshop](http://www.lpeshop.co.kr) · [LP Gallery](http://www.lpgallery.co.kr) · [LP King](http://www.lpking.co.kr) · [Mikrokosmos](http://www.mikrokosmos.com)
 
-Lee cites OperaGlass, the Durbeck Archive, Henry Fogel’s collection and the Erich Kleiber site. He credits Bob Lim for information on Suter’s oratorio and Duncan Peppercorn for details on Decca LX 3095. Lee notes that his email to OperaGlass bounced. [OperaGlass](http://rick.stanford.edu/opera/main.html) · [The Durbeck archive](http://www.datalogue.info/) · [Henry Fogel's record collections](http://www.henrysrecords.org/) · [Erich Kleiber](http://www.thrsw.com/erich/erich.html)
+I cite OperaGlass, the Durbeck Archive, Henry Fogel’s collection and the Erich Kleiber site. I thank Bob Lim for information on Suter’s oratorio and Duncan Peppercorn for details on Decca LX 3095. My email to OperaGlass was returned. [OperaGlass](http://rick.stanford.edu/opera/main.html) · [The Durbeck archive](http://www.datalogue.info/) · [Henry Fogel's record collections](http://www.henrysrecords.org/) · [Erich Kleiber](http://www.thrsw.com/erich/erich.html)
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

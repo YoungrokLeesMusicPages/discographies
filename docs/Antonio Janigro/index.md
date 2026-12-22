@@ -1635,6 +1635,6 @@ W: [Webern](#webern) - [Williams, Ralph Vaughan](#williams-ralph-vaughan)
 
 Copyright © 2005–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

@@ -3,21 +3,21 @@
 ## Notes
 
 - The original discography was published in two parts, covering J. S. Bach through Debussy and Dvořák through Trapp.
-- The source describes the discography as imperfect because information about Pearl and other independent-label recordings was limited, and it welcomed additions concerning unlisted recording data, broadcasts, and rare CDs.
+- This discography is imperfect because my sources are limited. I have little information on recordings from Pearl and other independent labels, and welcome additional recording data, broadcasts, and information on rare CDs.
 - Unless otherwise stated, recordings are monaural. Columbia 33CX releases are monaural.
 - Japanese issue prefixes identified by the source include EMI TOCE, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony SRCR, BMG BVCC, Testament UCCN, and Warner WPCC.
 - Source abbreviations include DE (Germany), FR (France), IT (Italy), AU (Australia), NZ (New Zealand), JP (Japan), KR (Korea), and AS (electronically reprocessed stereo).
-- Album numbers were linked to jacket images when available. Releases from Dante/LYS, Iron Needle, Enterprise, and similar labels were generally excluded.
-- The source thanks the owner of mikrokosmos.com for providing hosting space.
+- Album numbers link to jacket images when I can obtain them. If possible, I excluded releases from Dante/LYS, Iron Needle, Enterprise, and similar labels.
+- Thanks to the owner of mikrokosmos.com for offering me hosting space.
 - Both parts were created August 20, 2001. Part 1 was last updated June 20, 2010; part 2 was last updated June 9, 2013.
 
 ## Acknowledgements and Sources
 
-The source credits Marc van Bemmel, Tom Brannigon, HWANG Jun-Pil, CHOI Sungook, Chiu Chi Lin, Tom Deacon, Hartmut Kanthofer, Phil P. Lin, Robert Linder, Farhan Malik, Paul Miller, NEGISHI Ken, OKITSU Yukihiro, OTANI Masahiko, Alex Sciocchetti, TAKEUCHI Yoshihiro, Greg Weis, and Eric Zuesse for corrections, recording dates, release information, discographical references, and artwork.
+I thank Marc van Bemmel, Tom Brannigon, HWANG Jun-Pil, CHOI Sungook, Chiu Chi Lin, Tom Deacon, Hartmut Kanthofer, Phil P. Lin, Robert Linder, Farhan Malik, Paul Miller, NEGISHI Ken, OKITSU Yukihiro, OTANI Masahiko, Alex Sciocchetti, TAKEUCHI Yoshihiro, Greg Weis, and Eric Zuesse for corrections, recording dates, release information, discographical references, and artwork.
 
 Specific contributions included Beethoven and Mozart LP information from Marc van Bemmel; Beethoven sonata and *Für Elise* data from HWANG Jun-Pil, Chiu Chi Lin, Phil P. Lin, and Farhan Malik; Mozart sonata dates from CHOI Sungook; Ravel recording dates from Tom Deacon; Columbia and Discocorp information from Hartmut Kanthofer, Robert Linder, and Paul Miller; Karajan, Dennis Brain, Kubelík, and Rosbaud discographical references from NEGISHI Ken, OKITSU Yukihiro, OTANI Masahiko, and TAKEUCHI Yoshihiro; Brahms concerto information from Alex Sciocchetti; and Schumann and Franck information from Eric Zuesse.
 
-The source also cites Youngrok LEE's records, label and retail catalogues, the Wilhelm Furtwängler discography compiled and updated by Zoltán Rockenbauer and Károly Dán, several specialist LP catalogues, and Joseph Banowetz's *The Pianist's Guide to Pedaling* (Indiana University Press, 1985).
+My other sources include my own records, label and retail catalogues, the Wilhelm Furtwängler discography compiled and updated by Zoltán Rockenbauer and Károly Dán, several specialist LP catalogues, and Joseph Banowetz's *The Pianist's Guide to Pedaling* (Indiana University Press, 1985).
 
 ## Composer Index
 
@@ -1292,7 +1292,7 @@ T: [Tartini](#tartini) - [Trapp, Lynn](#trapp-lynn)
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing,
+Links are welcome, but please get my approval before reusing,
 copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

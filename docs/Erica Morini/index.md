@@ -2,14 +2,14 @@
 
 Created 16 October 2005. Last updated 6 May 2016. [Youngrok LEE’s original discography](https://web.archive.org/web/20260114112349/https://lee.classite.com/music/Morini/discography-morini.htm)
 
-Lee prioritized CDs available when he compiled the discography. He welcomes suggestions and excluded most releases from labels such as Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
+I tried to include recently available CDs first, and I excluded most releases from labels such as Iron Needle and Enterprise. I welcome suggestions. [Hall of Shame](http://www.musicandarts.com/shame.html)
 
-- Lee groups Epic LC/SC, Columbia 33CX/ML, and Westminster XWN LPs under the source’s mono series note.
+- Epic LC/SC, Columbia 33CX/ML, and Westminster XWN LPs are mono series.
 - Japanese issues include Toshiba EMI TOCE, Decca UCCD, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP and UCCP, Sony SRCR, SGR and SICC, BMG BVCC, Testament UCCN, Warner WPCC, Refrain, King Records, Seven Seas, and Nippon Columbia/Denon.
 - Korean issues include Oasis OE for EMI, Seong-Eum DG RG and Decca RD, and Sony JC KJCK tapes, KJCL LPs, and CCK CDs.
-- Lee identifies the Korean DG 40044 set as a licensed edition of the Japanese MCA-Victor MVCZ-10101~11 set. He credits [his blog post](http://fischer.egloos.com/4798822) for photographs of the set.
+- The Korean DG 40044 set is a licensed edition of the Japanese MCA-Victor MVCZ-10101~11 set. See [my blog post](http://fischer.egloos.com/4798822) for photographs of the set.
 
-Lee thanks [Mikrokosmos](http://www.mikrokosmos.com/) for hosting.
+I thank [Mikrokosmos](http://www.mikrokosmos.com/) for hosting.
 
 **Composer index**
 
@@ -362,7 +362,7 @@ Z: [Zarzycki](#zarzycki)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="kreisler-liebesleid-rec-1"></a>1 | ca. 1956(monaural) | **With**: Leon Pommers(p)<br>**Note**: Lee lists a shared recording for Liebesleid, Caprice viennois, and Schön Rosmarin. | **LP**: Westminster XWN-18087 / SWN-18087 / WN-18087 / WMS 1011(3 set)<br>**CD**: MCA-Victor MVCZ-10101~11(11 set; JP), DG 40044(11 set; KR), Spectrum CDSMAC 012(4 set) |
+| <a id="kreisler-liebesleid-rec-1"></a>1 | ca. 1956(monaural) | **With**: Leon Pommers(p)<br>**Note**: Shared recording entry for Liebesleid, Caprice viennois, and Schön Rosmarin. | **LP**: Westminster XWN-18087 / SWN-18087 / WN-18087 / WMS 1011(3 set)<br>**CD**: MCA-Victor MVCZ-10101~11(11 set; JP), DG 40044(11 set; KR), Spectrum CDSMAC 012(4 set) |
 
 <a id="kreisler-caprice-viennois"></a>
 
@@ -370,7 +370,7 @@ Z: [Zarzycki](#zarzycki)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="kreisler-caprice-viennois-rec-1"></a>1 | ca. 1956(monaural) | **With**: Leon Pommers(p)<br>**Note**: Lee lists a shared recording for Liebesleid, Caprice viennois, and Schön Rosmarin. | **LP**: Westminster XWN-18087 / SWN-18087 / WN-18087 / WMS 1011(3 set)<br>**CD**: MCA-Victor MVCZ-10101~11(11 set; JP), DG 40044(11 set; KR), Spectrum CDSMAC 012(4 set) |
+| <a id="kreisler-caprice-viennois-rec-1"></a>1 | ca. 1956(monaural) | **With**: Leon Pommers(p)<br>**Note**: Shared recording entry for Liebesleid, Caprice viennois, and Schön Rosmarin. | **LP**: Westminster XWN-18087 / SWN-18087 / WN-18087 / WMS 1011(3 set)<br>**CD**: MCA-Victor MVCZ-10101~11(11 set; JP), DG 40044(11 set; KR), Spectrum CDSMAC 012(4 set) |
 
 <a id="kreisler-schon-rosmarin"></a>
 
@@ -378,7 +378,7 @@ Z: [Zarzycki](#zarzycki)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="kreisler-schon-rosmarin-rec-1"></a>1 | ca. 1956(monaural) | **With**: Leon Pommers(p)<br>**Note**: Lee lists a shared recording for Liebesleid, Caprice viennois, and Schön Rosmarin. | **LP**: Westminster XWN-18087 / SWN-18087 / WN-18087 / WMS 1011(3 set)<br>**CD**: MCA-Victor MVCZ-10101~11(11 set; JP), DG 40044(11 set; KR), Spectrum CDSMAC 012(4 set) |
+| <a id="kreisler-schon-rosmarin-rec-1"></a>1 | ca. 1956(monaural) | **With**: Leon Pommers(p)<br>**Note**: Shared recording entry for Liebesleid, Caprice viennois, and Schön Rosmarin. | **LP**: Westminster XWN-18087 / SWN-18087 / WN-18087 / WMS 1011(3 set)<br>**CD**: MCA-Victor MVCZ-10101~11(11 set; JP), DG 40044(11 set; KR), Spectrum CDSMAC 012(4 set) |
 
 <a id="kreisler-londonderry-air"></a>
 
@@ -854,14 +854,14 @@ Z: [Zarzycki](#zarzycki)
 
 **References listed by Youngrok LEE**
 
-Lee used his own records, online retailers, label catalogs, and AllMusic. [USA](http://www.amazon.com) · [Germany](http://www.amazon.de) · [France](http://www.amazon.fr) · [Japanese](http://www.amazon.co.jp) · [HMV Japan](http://www.hmv.co.jp) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [Universal Classics](http://www.universalclassics.com/) · [Sony Classical](http://www.sonyclassical.com) · [Music & Arts](http://www.musicandarts.com/) · [Naxos](http://www.naxos.com/naxos/naxos.htm) · [Testament](http://www.testament.co.uk) · [Tahra Productions](http://www.tahra.com/) · [Allmusic.com](http://www.allmusic.com)
+I used my own records, online retailers, label catalogs, and AllMusic. [USA](http://www.amazon.com) · [Germany](http://www.amazon.de) · [France](http://www.amazon.fr) · [Japanese](http://www.amazon.co.jp) · [HMV Japan](http://www.hmv.co.jp) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [Universal Classics](http://www.universalclassics.com/) · [Sony Classical](http://www.sonyclassical.com) · [Music & Arts](http://www.musicandarts.com/) · [Naxos](http://www.naxos.com/naxos/naxos.htm) · [Testament](http://www.testament.co.uk) · [Tahra Productions](http://www.tahra.com/) · [Allmusic.com](http://www.allmusic.com)
 
-Lee used LP and 78 rpm dealers’ catalogs and listings. [A Classical Records](http://www.classicalrecords.com/) · [Around and Around Records](http://www.purbeckweb.co.uk/lp/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [eBay](http://www.ebay.com) · [Mikrokosmos](http://www.mikrokosmos.com)
+I used LP and 78 rpm dealers’ catalogs and listings. [A Classical Records](http://www.classicalrecords.com/) · [Around and Around Records](http://www.purbeckweb.co.uk/lp/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [eBay](http://www.ebay.com) · [Mikrokosmos](http://www.mikrokosmos.com)
 
-Lee credits Kato Yukihiro for the Japanese Westminster and US Decca list, the Charles Munch discography, Henry Fogel’s collection, Allan Evans for Arbiter 151, and Raul Valcarel Martinez for VAI films. [KATO Yukihiro's home](http://homepage1.nifty.com/classicalcd/) · [Japanese Westminster-USA Decca recordings](http://homepage1.nifty.com/classicalcd/japanesecd/westminster/erica_morini.htm) · [Charles Munch discography](http://b.duhoux.free.fr/munch.html) · [Henry Fogel's record collections](http://www.henrysrecords.org/)
+I thank Kato Yukihiro for the Japanese Westminster and US Decca list, Allan Evans for Arbiter 151, and Raul Valcarel Martinez for VAI films. My sources also include the Charles Munch discography and Henry Fogel’s collection. [KATO Yukihiro's home](http://homepage1.nifty.com/classicalcd/) · [Japanese Westminster-USA Decca recordings](http://homepage1.nifty.com/classicalcd/japanesecd/westminster/erica_morini.htm) · [Charles Munch discography](http://b.duhoux.free.fr/munch.html) · [Henry Fogel's record collections](http://www.henrysrecords.org/)
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

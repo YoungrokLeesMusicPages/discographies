@@ -462,7 +462,7 @@ V: [Vivaldi](#vivaldi)
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing,
+Links are welcome, but please get my approval before reusing,
 copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

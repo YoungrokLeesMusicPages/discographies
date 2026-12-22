@@ -2,9 +2,9 @@
 
 Created 2 October 2006. Last updated 24 April 2016. [Youngrok LEE’s original discography](https://web.archive.org/web/20190327213455/http://lee.classite.com:80/music/Haefliger/discography-haefliger.htm)
 
-Lee describes the catalogue as incomplete and welcomes additions, especially broadcasts and uncommon CD or LP issues. He identifies Columbia 33CX, DGG LPM and LPEM, and Archiv APM as mono LP series. Japanese CD series include Toshiba-EMI TOCE, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony SRCR, BMG BVCC, and Warner WPCC. Korean issues include DG RG, Decca RD, Philips RP, and JC KJCL LPs and KJCK tapes.
+This discography is imperfect because my sources are limited. I welcome additions, especially broadcasts and uncommon CD or LP issues. Columbia 33CX, DGG LPM and LPEM, and Archiv APM are mono LP series. Japanese CD series include Toshiba-EMI TOCE, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony SRCR, BMG BVCC, and Warner WPCC. Korean issues include DG RG, Decca RD, Philips RP, and JC KJCL LPs and KJCK tapes.
 
-Lee excludes issues from labels including Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html) He thanks [Mikrokosmos](https://www.mikrokosmos.com/) for hosting.
+I excluded issues from labels including Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html) I thank [Mikrokosmos](https://www.mikrokosmos.com/) for hosting.
 
 **Composer index**
 
@@ -1306,12 +1306,12 @@ W: [Wagner](#wagner) - [Wolf](#wolf)
 
 **References and acknowledgements**
 
-Lee used his own records and catalogues of Furtwängler and Deutsche Grammophon LPs, label and dealer catalogues, the [CHARM discography resources](https://charm.rhul.ac.uk/discography/disco_resources.html), Philip Stuart’s Decca discography, and DISMARC.
+I used my own records and catalogues of Furtwängler and Deutsche Grammophon LPs, label and dealer catalogues, the [CHARM discography resources](https://charm.rhul.ac.uk/discography/disco_resources.html), Philip Stuart’s Decca discography, and DISMARC.
 
-Lee credits Ken Negishi for information on recordings with Karajan, Edward F. Durbeck III for opera releases and casts, Allan Pluth for a live 1969 Beethoven Ninth, and Toshio Ohwaki for documentation of the Blacher recording. Lee also consulted the Maria Stader discography, Henry Fogel’s collection, and the catalogue of Bruno Walter’s recorded performances.
+I thank Ken Negishi for information on recordings with Karajan, Edward F. Durbeck III for opera releases and casts, Allan Pluth for a live 1969 Beethoven Ninth, and Toshio Ohwaki for documentation of the Blacher recording. I also consulted the Maria Stader discography, Henry Fogel’s collection, and the catalogue of Bruno Walter’s recorded performances.
 
 Copyright © 2006–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

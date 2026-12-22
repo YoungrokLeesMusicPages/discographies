@@ -2,11 +2,11 @@
 
 ## Notes
 
-This discography covers Wilhelm Backhaus recordings from Albéniz to Weber. The original sources were split across two pages: part 1, from Albéniz to Brahms, and part 2, from Chabrier to Weber. The source notes that some discographical information remains incomplete, especially for the 78s era and Decca monaural Beethoven sonatas, and welcomes additional information about broadcast tapes and rare CDs.
+This discography covers Wilhelm Backhaus recordings from Albéniz to Weber. The original sources were split across two pages: part 1, from Albéniz to Brahms, and part 2, from Chabrier to Weber. This discography is imperfect because my sources are limited. I have little information on recordings from the 78s era and Decca monaural Beethoven sonatas, and welcome additional information about broadcast tapes and rare CDs.
 
-Album numbers may link to jacket images where the source provides them. Recently available CDs were prioritized in the source. Iron Needle, Enterprise, and similar releases were excluded. Serial-number and abbreviation notes were kept on the source label-notes page.
+Album numbers link to jacket images when I can obtain them. I tried to include recently available CDs first, and excluded most issues from Iron Needle, Enterprise, and similar labels. For serial numbers and abbreviations, see my label-notes page.
 
-Special thanks in the source go to Jui-Yuan Yen and Philip Stuart.
+Special thanks to Jui-Yuan Yen and Philip Stuart.
 
 ## Composer Index
 
@@ -1348,9 +1348,9 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 ## Resources And Contributions
 
-Source resources include Youngrok Lee’s own records, All Classical Guide, Amazon USA and Japan, Japanese HMV, Japanese Tower Records, record-company catalogs, ArkivMusic, Philip Stuart’s Decca catalog, and the HMV DB database. The Haydn section source also links to [Images of Decca issues (posting)](http://fischer.egloos.com/4049843).
+My sources include my own records, All Classical Guide, Amazon USA and Japan, Japanese HMV, Japanese Tower Records, record-company catalogs, ArkivMusic, Philip Stuart’s Decca catalog, and the HMV DB database. See also my posting, [Images of Decca issues](http://fischer.egloos.com/4049843).
 
-The source acknowledges Chiu Chi Lin’s Backhaus discography, John Hunt, Jui-Yuan Yen, Philip Stuart, and additional individual contributors. The Decca *The Complete Backhaus* 46-LP set was excluded. The source notes that some online Philips and Decca dates for Philips 456 718-2 were incorrect, and that some Decca-set information was not the first priority because sources disagreed. The second source page notes that Chabrier, Daquin, Debussy, Dvorák, Falla, Gounod, Moszkowski, and Weber entries rely on Chiu Chi Lin’s Backhaus discography, based on John Hunt’s Backhaus LP anthology.
+I acknowledge Chiu Chi Lin’s Backhaus discography, John Hunt, Jui-Yuan Yen, Philip Stuart, and additional individual contributors. I excluded the Decca *The Complete Backhaus* 46-LP set. Some online Philips and Decca dates for Philips 456 718-2 were incorrect, and I did not give some Decca-set information first priority because the sources disagreed. The Chabrier, Daquin, Debussy, Dvorák, Falla, Gounod, Moszkowski, and Weber entries rely on Chiu Chi Lin’s Backhaus discography, based on John Hunt’s Backhaus LP anthology.
 
 Created: Dec. 1999. Last updates: part 1, 1st Aug. 2025; part 2, 22nd Jul. 2023.
 
@@ -1358,6 +1358,6 @@ Created: Dec. 1999. Last updates: part 1, 1st Aug. 2025; part 2, 22nd Jul. 2023.
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

@@ -4,13 +4,13 @@ Compiled by Roger Smithson, with the web edition maintained and extended by Roge
 
 Created 21 July 2000. Last updated 23 August 2013 (main catalogue) and 12 July 2008 (Well-Tempered Clavier). [Original main catalogue](https://web.archive.org/web/20220926040924/https://lee.classite.com/music/Fischer/Discography_Fischer.htm) · [Original Well-Tempered Clavier catalogue](https://web.archive.org/web/20180420232630/http://lee.classite.com:80/music/Fischer/discography-fischer-wtc.htm)
 
-This catalogue draws on Smithson’s *The Recordings of Edwin Fischer* and Lee’s additions. Lee welcomes information on rare releases and broadcasts, and thanks [Mikrokosmos](http://www.mikrokosmos.com/) for hosting.
+This catalogue draws on Roger Smithson’s *The Recordings of Edwin Fischer*, which I extended. I welcome information on rare releases and broadcasts, and thank [Mikrokosmos](http://www.mikrokosmos.com/) for hosting.
 
 - Fischer conducts concertos and orchestral works unless another conductor is specified.
 - Matrix notation follows the source: 5470~73 [1,4,2,2] denotes takes 5470-1, 5471-4, 5472-2 and 5473-2.
 - DE Germany, FR France, IT Italy, AU Australia, NZ New Zealand, JP Japan, KR Korea. AS denotes electronically simulated stereo.
 - Japanese CD series include EMI TOCE, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony SRCR, BMG BVCC, Testament UCCN and Warner WPCC. Korean releases include Oasis OE (EMI) and Seong-Eum DG RG / Decca RD.
-- Lee excludes most issues from labels including Iron Needle, Arkadia and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
+- I excluded most issues from labels including Iron Needle, Arkadia and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
 
 **Composer index**
 
@@ -146,7 +146,7 @@ W: [Wassenaer, Unico Wilhelm van (1692–1766)](#wassenaer-unico-wilhelm-van-169
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="bach-j-s-prelude-and-fugue-in-e-flat-major-bwv-552-st-anne-trans-busoni-korean-rec-1"></a>1 | 25th Apr. 1933, No.3 Studio, Abbey Road, London | transferring from 78s; Keith Hardwick(EMI LPs), Anthony Casuccio(Naxos)<br>**Note**: Naxos release has a missediting in Prelude.<br>**Note**: Lee links this work to his [Korean-language Bach-Busoni page](https://web.archive.org/web/20220926040924/https://lee.classite.com/music/Bach-Busoni/BWV552.htm). | **Matrix**: 2B 6647~50 [ 3,2,2,1 ]<br>**78s**: HMV DB 1191~92 / M6 336659 3, Victrola 7960~61 / JD 519~20(JP)<br>**LP**: HMV COLH 50, Pathé-Marconi COLH 50 / 2C 061 01304 / 2C 151 54045~49(5 set)(Références), Electrola EX 137 29 0991~93(3 set), Angel IC 6045(Seraphim), Toshiba GR-40 / GR 2187 / GR 2036~40(5 set)<br>**CD**: Pearl GEMM 0017(2 set) / GEMM 9481, Naxos [8.111119](https://www.naxos.com/CatalogueDetail/?id=8.111119), Toshiba TOCE-9199 / TOCE-11500(2 set), Toshiba-Shinseido SGR 7118 |
+| <a id="bach-j-s-prelude-and-fugue-in-e-flat-major-bwv-552-st-anne-trans-busoni-korean-rec-1"></a>1 | 25th Apr. 1933, No.3 Studio, Abbey Road, London | transferring from 78s; Keith Hardwick(EMI LPs), Anthony Casuccio(Naxos)<br>**Note**: Naxos release has a missediting in Prelude.<br>**Note**: See my [Korean-language Bach-Busoni page](https://web.archive.org/web/20220926040924/https://lee.classite.com/music/Bach-Busoni/BWV552.htm). | **Matrix**: 2B 6647~50 [ 3,2,2,1 ]<br>**78s**: HMV DB 1191~92 / M6 336659 3, Victrola 7960~61 / JD 519~20(JP)<br>**LP**: HMV COLH 50, Pathé-Marconi COLH 50 / 2C 061 01304 / 2C 151 54045~49(5 set)(Références), Electrola EX 137 29 0991~93(3 set), Angel IC 6045(Seraphim), Toshiba GR-40 / GR 2187 / GR 2036~40(5 set)<br>**CD**: Pearl GEMM 0017(2 set) / GEMM 9481, Naxos [8.111119](https://www.naxos.com/CatalogueDetail/?id=8.111119), Toshiba TOCE-9199 / TOCE-11500(2 set), Toshiba-Shinseido SGR 7118 |
 
 <a id="bach-j-s-chorale-prelude-bwv-639-ich-ruf-zu-dir-herr-jesu-christ-trans-busoni"></a>
 
@@ -1530,12 +1530,12 @@ Henning Smidth (formerly H. S. Olsen), whose 1974 discography formed the basis o
 
 **References and contributions listed by Youngrok LEE**
 
-- Smithson’s third-edition discography, Lee’s collection, All Classical Guide, Amazon’s regional sites, HMV Japan, Tower Records Japan, and the EMI, Universal Classics, Sony Classical, Music & Arts, Naxos, Testament and Tahra catalogues.
-- For recordings with Wilhelm Furtwängler, Lee refers to the Rockenbauer/Dán catalogue and [his own revision](https://youngrokleesmusicpages.github.io/discographies/Wilhelm%20Furtw%C3%A4ngler/). LP references include A Classical Records, Around and Around Records, Louis Speichler’s Fine Classical Music Records and Mikrokosmos.
+- Smithson’s third-edition discography, my collection, All Classical Guide, Amazon’s regional sites, HMV Japan, Tower Records Japan, and the EMI, Universal Classics, Sony Classical, Music & Arts, Naxos, Testament and Tahra catalogues.
+- For recordings with Wilhelm Furtwängler, see the Rockenbauer/Dán catalogue and [my revision](https://youngrokleesmusicpages.github.io/discographies/Wilhelm%20Furtw%C3%A4ngler/). LP references include A Classical Records, Around and Around Records, Louis Speichler’s Fine Classical Music Records and Mikrokosmos.
 - Marc van Bemmel (EMI LPs), Tom Brannigan (Bach concertos and WTC LPs, the Brahms third sonata), Henry Fogel (Toshiba-Shinseido releases), HOSHINO Yoshikuni (Arkadia, Shinseido, Music & Arts 1080, Tahra Schwarzkopf and Royal Danish Orchestra releases), John L. Hyde-Smith (BWV 1053), TOSCA-san (Böhm recordings), Jean-Michel Molkhou (78 rpm data and corrections), Marco Papi (Mozart’s Prague Symphony, Beethoven Sonata No. 32 and Brahms Trio No. 1), Eric Polin (corrections), Wang Wei (Orfeo Beethoven trio), Ray Wood (Mozart K. 466 with Jochum), and YE Zhiqiu (Andante 1110).
 
 Copyright © 1999–present, Youngrok LEE. The underlying discography was compiled by Roger Smithson.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

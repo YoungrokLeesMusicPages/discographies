@@ -1,6 +1,6 @@
 # Wilhelm Furtwängler Discography
 
-Youngrok LEE revised the catalogue compiled by Zoltán Rockenbauer (CDs) and Károly Dán (LPs), who drew on John Hunt and René Trémine. Lee records Dán’s permission for his revision. Lee indexed the repertoire, added later issues and production credits, corrected entries, and excluded certain labels, including Iron Needle and Enterprise. [Earlier Rockenbauer and Dán catalogue](https://web.archive.org/web/20030608095829/www.fornax.hu/wfsh/disco.html)
+I revised the catalogue compiled by Zoltán Rockenbauer (CDs) and Károly Dán (LPs), who drew on John Hunt and René Trémine, with Mr. Dán’s approval. I indexed the repertoire, added later issues and production credits, corrected entries, and excluded certain labels, including Iron Needle and Enterprise. [Earlier Rockenbauer and Dán catalogue](https://web.archive.org/web/20030608095829/www.fornax.hu/wfsh/disco.html)
 
 - [Part 1 · Bach to Beethoven](https://lee.classite.com/music/Furtwangler/furtwangler-discography.htm). Created 18th Jan. 2002. Last update 9th Jun. 2013.
 - [Part 2 · Berlioz to Mendelssohn](https://lee.classite.com/music/Furtwangler/furtwangler-discography-2.htm). Created 18th Jan. 2002. Last update 9th Jun. 2013.
@@ -8,11 +8,11 @@ Youngrok LEE revised the catalogue compiled by Zoltán Rockenbauer (CDs) and Ká
 - [Part 4 · Wagner to Wolf and national anthems](https://lee.classite.com/music/Furtwangler/furtwangler-discography-4.htm). Created 18th Jan. 2002. Last update 20th Jun. 2010.
 - [Part 5 · Dubious recordings, speech, film, and Furtwängler’s compositions](https://lee.classite.com/music/Furtwangler/furtwangler-discography-5.htm). Created 19th Jan. 2002. Last update 20th Jun. 2010.
 
-Lee treats performances as live unless indicated otherwise. AS denotes electronically reprocessed stereo. OE identifies Korean Oasis issues under EMI licence and DG RG identifies Korean Seong-Eum issues.
+Performances are live unless indicated otherwise. AS denotes electronically reprocessed stereo. OE identifies Korean Oasis issues under EMI licence and DG RG identifies Korean Seong-Eum issues.
 
 Country codes include US (United States), DE (Germany), FR (France), IT (Italy), AU (Australia), NZ (New Zealand), JP (Japan), KR (Korea), and ARG (Argentina).
 
-Lee welcomes corrections and thanks [Mikrokosmos](https://www.mikrokosmos.com/) for hosting.
+I welcome corrections and thank [Mikrokosmos](https://www.mikrokosmos.com/) for hosting.
 
 **Composer index**
 
@@ -2585,12 +2585,12 @@ Note ; Furtwängler speaks in German unless otherwise indicated.
 
 **References and reuse**
 
-The original bibliography includes John Hunt’s discography in John Ardoin’s *The Furtwängler Sound* and René Trémine’s *Wilhelm Furtwängler: A Discography*. Lee also used his own records, label and retailer catalogues, and information supplied by collectors.
+The original bibliography includes John Hunt’s discography in John Ardoin’s *The Furtwängler Sound* and René Trémine’s *Wilhelm Furtwängler: A Discography*. I also used my own records, label and retailer catalogues, and information supplied by collectors.
 
-Lee credits Jay Kauffman for information on Audite’s RIAS edition, Roger Smithson for his Edwin Fischer discography, and Masayuki Nakamura for information on the Wilhelm Furtwängler Center of Japan’s releases. He thanks Robert Rivard for information and material relating to the early compositions.
+I thank Jay Kauffman for information on Audite’s RIAS edition, Roger Smithson for his Edwin Fischer discography, and Masayuki Nakamura for information on the Wilhelm Furtwängler Center of Japan’s releases. I thank Robert Rivard for information and material relating to the early compositions.
 
 The source credits John Hunt and René Trémine for the original (1998 onward), Zoltán Rockenbauer and Károly Dán for the web version, and Youngrok LEE for the revision (2002 onward).
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

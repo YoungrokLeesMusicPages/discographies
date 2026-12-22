@@ -2,15 +2,15 @@
 
 Created 28 April 2002. Lee last updated [part 1](https://web.archive.org/web/20260520124256/https://lee.classite.com/music/Cluytens/discography-cluytens.htm) on 1 May 2016 and [part 2](https://web.archive.org/web/20181023173830/http://lee.classite.com:80/music/Cluytens/discography-cluytens-2.htm) on 29 March 2016.
 
-Lee describes the limits of his sources and welcomes corrections, broadcast recordings, and rare CD or LP issues.
+This discography is imperfect because my sources are limited. I welcome corrections, broadcast recordings, and information on rare CD or LP issues.
 
-- Lee identifies Columbia 33CX and French FCX, and Pathé DT, DTX, and FALP as mono LP series. AS denotes electronically processed stereo.
+- Columbia 33CX and French FCX, and Pathé DT, DTX, and FALP are mono LP series. AS denotes electronically processed stereo.
 - Japanese issues include Toshiba-EMI, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony SRCR, BMG BVCC, Warner WPCC, Musical Note Domesti, and Altus.
 - Korean issues include Oasis OE for EMI, Seong-Eum DG RG and Decca RD, and Sony JC KJCK tapes, KJCL LPs, and CCK CDs.
 - Country codes include DE (Germany), FR (France), CA (Canada), IT (Italy), AU (Australia), NZ (New Zealand), JP (Japan), KR (Korea), ARG (Argentina), and SA (South Africa).
-- Lee excludes labels such as Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
+- I excluded issues from labels such as Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
 
-Lee thanks D. Kern Holoman for permission to use data from the Orchestre de la Société des Concerts du Conservatoire archive, and [Mikrokosmos](http://www.mikrokosmos.com/) for hosting.
+Special thanks to D. Kern Holoman for permission to use data from the Orchestre de la Société des Concerts du Conservatoire archive, and to [Mikrokosmos](http://www.mikrokosmos.com/) for hosting.
 
 **Composer index**
 
@@ -1889,7 +1889,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="verdi-opera-don-carlos-o-don-fatale-act-iii-rec-1"></a>1 | (Jun. 1959, Salle Wagram, Paris) | **With**: Rita Gorr(Ms) / Orchestre du Théâtre National de l'Opéra, Paris<br>Producer/Engineer ; René Challan/Walter Ruhlmann<br>**Note**: Lee lists a shared session for the Don Carlos and Il Trovatore excerpts. | **LP**: Pathé-Marconi FALP 615 / ASDF 141 / FALP 30219 , HMV ALP 1887 / ASD 456, Angel S 35795, EMI C 053 11149 / 1111491 |
+| <a id="verdi-opera-don-carlos-o-don-fatale-act-iii-rec-1"></a>1 | (Jun. 1959, Salle Wagram, Paris) | **With**: Rita Gorr(Ms) / Orchestre du Théâtre National de l'Opéra, Paris<br>Producer/Engineer ; René Challan/Walter Ruhlmann<br>**Note**: Shared session for the Don Carlos and Il Trovatore excerpts. | **LP**: Pathé-Marconi FALP 615 / ASDF 141 / FALP 30219 , HMV ALP 1887 / ASD 456, Angel S 35795, EMI C 053 11149 / 1111491 |
 
 <a id="verdi-opera-il-trovatore-condotta-ell-era-in-ceppi-act-ii"></a>
 
@@ -1897,7 +1897,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="verdi-opera-il-trovatore-condotta-ell-era-in-ceppi-act-ii-rec-1"></a>1 | (Jun. 1959, Salle Wagram, Paris) | **With**: Rita Gorr(Ms) / Orchestre du Théâtre National de l'Opéra, Paris<br>Producer/Engineer ; René Challan/Walter Ruhlmann<br>**Note**: Lee lists a shared session for the Don Carlos and Il Trovatore excerpts. | **LP**: Pathé-Marconi FALP 615 / ASDF 141 / FALP 30219 , HMV ALP 1887 / ASD 456, Angel S 35795, EMI C 053 11149 / 1111491 |
+| <a id="verdi-opera-il-trovatore-condotta-ell-era-in-ceppi-act-ii-rec-1"></a>1 | (Jun. 1959, Salle Wagram, Paris) | **With**: Rita Gorr(Ms) / Orchestre du Théâtre National de l'Opéra, Paris<br>Producer/Engineer ; René Challan/Walter Ruhlmann<br>**Note**: Shared session for the Don Carlos and Il Trovatore excerpts. | **LP**: Pathé-Marconi FALP 615 / ASDF 141 / FALP 30219 , HMV ALP 1887 / ASD 456, Angel S 35795, EMI C 053 11149 / 1111491 |
 
 <a id="wagner"></a>
 
@@ -2049,7 +2049,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 - 4. Puccini; La Bohème - Acte III - 'La chambre qu'autrefois j'avais quittée'
 - 5. Gounod; Mireille - Acte IV - 'Voici la vaste plaine'
 - 6. Puccini ; Madame Butterfly - Acte II - 'Sur la mer calmée'
-- Lee attributes the Louise excerpt to Gounod and gives Act II. [Festival d’Aix-en-Provence programme](https://medias.festival-aix.com/sites/default/files/uploads/passerelles/2025/Dossier%20pedagogiques%2025_Louise_FINAL.pdf#page=3)
+- The original catalogue attributes the Louise excerpt to Gounod and gives Act II. [Festival d’Aix-en-Provence programme](https://medias.festival-aix.com/sites/default/files/uploads/passerelles/2025/Dossier%20pedagogiques%2025_Louise_FINAL.pdf#page=3)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
@@ -2070,7 +2070,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 - 7. Massenet, Hérodiade – Air d’Hérode
 - 8. Verdi ; Rigoletto - Air de Rigoletto
 - 9. Massenet; Le Jongleur de Notre-Dame(Legende~, Marie avec l'enfant-J)
-- Lee attributes Hérodiade to Gounod. [Lyric Opera of Chicago](https://www.lyricopera.org/lyric-lately/get-to-know-herodiade/)
+- The original catalogue attributes Hérodiade to Gounod. [Lyric Opera of Chicago](https://www.lyricopera.org/lyric-lately/get-to-know-herodiade/)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
@@ -2121,15 +2121,15 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 **References and acknowledgements from Youngrok LEE**
 
-Lee consulted his own records, online retailers, discographies, and record labels. [Discogs.com](http://www.discogs.com/) · [USA](http://www.amazon.com) · [Germany](http://www.amazon.de) · [France](http://www.amazon.fr) · [Japanese](http://www.amazon.co.jp) · [HMV Japan](http://www.hmv.co.jp) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [Music & Arts](http://www.musicandarts.com/) · [Testament](http://www.testament.co.uk) · [Andante productions](http://www.andante.com) · [Tahra Productions](http://www.tahra.com/)
+I consulted my own records, online retailers, discographies, and record labels. [Discogs.com](http://www.discogs.com/) · [USA](http://www.amazon.com) · [Germany](http://www.amazon.de) · [France](http://www.amazon.fr) · [Japanese](http://www.amazon.co.jp) · [HMV Japan](http://www.hmv.co.jp) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [Music & Arts](http://www.musicandarts.com/) · [Testament](http://www.testament.co.uk) · [Andante productions](http://www.andante.com) · [Tahra Productions](http://www.tahra.com/)
 
 Jacob Harnoy supplied information on Teresa Stich-Randall recordings and Doremi releases. [Doremi Homepage](http://www.doremi.com/doremi.html) · [Jacob Harnoy](https://web.archive.org/web/20181023173830/http://lee.classite.com:80/cdn-cgi/l/email-protection#f598949c99b5919a8790989cdb969a98)
 
-Lee consulted Forgotten Records for LP transfers. [http://www.forgottenrecords.com/](http://www.forgottenrecords.com/)
+I consulted Forgotten Records for LP transfers. [http://www.forgottenrecords.com/](http://www.forgottenrecords.com/)
 
-Lee consulted LP dealers’ catalogs and thanked Hiroshi Kuroda for help with Mikrokosmos. [A Classical Records](http://www.classicalrecords.com/) · [Analog Collector, Classical records collectors](http://www.analog-collector.com/) · [Around and Around Records](http://www.purbeckweb.co.uk/lp/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [Classic LP Sale](http://www.eavb.co.uk/lp/lp16.html) · [Louis Speichler's Fine Classical Music Records](http://members.aol.com/lourecords/index.html#MUSIC) · [LP Gallery](http://www.lpgallery.co.kr) · [LP King](http://www.lpking.co.kr) · [Mikrokosmos](http://www.mikrokosmos.com) · [Thamesweb LP market](http://www.thamesweb.co.uk/market/records/crogerc.html)
+I consulted LP dealers’ catalogs and thanked Hiroshi Kuroda for help with Mikrokosmos. [A Classical Records](http://www.classicalrecords.com/) · [Analog Collector, Classical records collectors](http://www.analog-collector.com/) · [Around and Around Records](http://www.purbeckweb.co.uk/lp/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [Classic LP Sale](http://www.eavb.co.uk/lp/lp16.html) · [Louis Speichler's Fine Classical Music Records](http://members.aol.com/lourecords/index.html#MUSIC) · [LP Gallery](http://www.lpgallery.co.kr) · [LP King](http://www.lpking.co.kr) · [Mikrokosmos](http://www.mikrokosmos.com) · [Thamesweb LP market](http://www.thamesweb.co.uk/market/records/crogerc.html)
 
-Lee consulted the Monsalvat discography for Parsifal. [http://home.c2i.net/monsalvat](http://home.c2i.net/monsalvat)
+I consulted the Monsalvat discography for Parsifal. [http://home.c2i.net/monsalvat](http://home.c2i.net/monsalvat)
 
 Lee recommends the Orchestre de la Société des Concerts du Conservatoire site for additional Cluytens recordings and thanks its compiler D. Kern Holoman. [Orchestre de la Société des Concerts du Conservatoire, Paris](http://hector.ucdavis.edu/SdC/) · [Orchestre de la Société des Concerts du Conservatoire, Paris](http://hector.ucdavis.edu/sdc/) · [D. Kern Holoman](https://web.archive.org/web/20181023173830/http://lee.classite.com:80/cdn-cgi/l/email-protection#ddb9b6b5b2b1b2b0bcb39da8beb9bcabb4aef3b8b9a8)
 
@@ -2156,6 +2156,6 @@ Lee recommends the Orchestre de la Société des Concerts du Conservatoire site 
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

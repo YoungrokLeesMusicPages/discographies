@@ -2,12 +2,12 @@
 
 ## Notes
 
-- The source describes the discography as imperfect because Amadeo and Columbia-label recordings are incompletely documented.
-- Additional information was explicitly welcomed, including recording data not on the page, broadcast recordings, and rare CDs.
-- Most jazz recordings were omitted.
-- LP and CD prefix explanations were delegated to the original site's label-notes page.
-- Items from labels such as Iron Needle and Enterprise were excluded, with the original page linking to Music & Arts' "Hall of Shame" as the reason.
-- Special thanks were given to KATO Yukihiro, Justin Urcis, late CHUN Sihyun, and M. Miguel Montfort.
+- This discography is imperfect because I have limited information on Amadeo and Columbia-label recordings.
+- I welcome additional recording data, broadcast recordings, and information on rare CDs.
+- I omitted most jazz recordings.
+- For explanations of LP and CD prefixes, see my label-notes page.
+- I excluded items from labels such as Iron Needle and Enterprise. For the reason, see the Music & Arts “Hall of Shame”.
+- Special thanks to KATO Yukihiro, Justin Urcis, the late CHUN Sihyun, and M. Miguel Montfort.
 
 ## Composer Index
 
@@ -1447,7 +1447,7 @@ W: [Weber](#weber)
 
 ## Resources And Contributions
 
-- Main resources: Youngrok Lee's records; Amazon and its regional divisions; Japanese HMV; Tower Records; DG; Sony Classical; Decca & Philips; Testament; Naxos; Music & Arts; Andante; ArkivMusic; Philip Stuart's Decca recordings complete catalog 1929-2009, edited July 2009; and London discography.
+- Main resources: my records; Amazon and its regional divisions; Japanese HMV; Tower Records; DG; Sony Classical; Decca & Philips; Testament; Naxos; Music & Arts; Andante; ArkivMusic; Philip Stuart's Decca recordings complete catalog 1929-2009, edited July 2009; and London discography.
 - Yahoo! Shopping: Friedrich Gulda.
 - LP resources: A Classical Records; Around and Around Records; Audiophile and Rare Classical LPs; Classic LP Sale; Complete stereophonic discography of Wiener Philharmoniker; Louis Speichler's Fine Classical Music Records; and Mikrokosmos.
 - Personal contributions: late CHUN Sihyun; CHANG Hyuk; HEO Pilseok; HIMAHITO Kitagawa; KATO Yukihiro; KON'NO Satoshi; Miguel Montfort; SHIROU Saeki; SUGITA Noriko; TAKEUCHI Yoshihiro; Ates Tanin; Justin Urcis; YE Zhiqiu; and bizan5609.
@@ -1459,6 +1459,6 @@ W: [Weber](#weber)
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

@@ -2,14 +2,14 @@
 
 Created 11 December 2003. Last updated 24 April 2016. [Youngrok LEE’s original discography](https://web.archive.org/web/20251110192920/https://lee.classite.com/music/Seefried/discography-seefried.htm)
 
-Lee notes gaps in his sources and welcomes additions, especially broadcast recordings and rare CDs and LPs.
+This discography is imperfect because my sources are limited. I welcome recording data not on this page, broadcast recordings, and information on rare CDs and LPs.
 
 - Japanese CD series include Toshiba-EMI, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony SRCR, BMG BVCC and Warner WPCC.
 - Columbia 33CX, DGG LPM and LPEM, and Archiv APM issues are monaural.
 - Korean releases include DG RG, Decca RD, Philips RP and JC KJCL LPs, and JC KJCK tapes.
-- Catalog numbers link to sleeve information where available. Lee excludes labels including Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
+- Catalog numbers link to sleeve information where available. I excluded issues from labels including Iron Needle and Enterprise. [Hall of Shame](http://www.musicandarts.com/shame.html)
 
-Lee thanks Mikrokosmos for hosting. [Mikrokosmos](http://www.mikrokosmos.com/)
+I thank Mikrokosmos for hosting. [Mikrokosmos](http://www.mikrokosmos.com/)
 
 **Composer index**
 
@@ -1523,14 +1523,14 @@ W: [Wagner](#wagner) - [Weber](#weber) - [Widmann](#widmann) - [Wolf](#wolf)
 
 **References listed by Youngrok LEE**
 
-**Recording references**. Lee consulted his collection, his own discographies, release catalogs, retailer listings and recording databases. [Furtwängler](https://web.archive.org/web/20251110192920/https://lee.classite.com/music/Furtwangler/furtwangler-discography.htm) · [Cluytens](https://web.archive.org/web/20251110192920/https://lee.classite.com/music/Cluytens/discography-cluytens.htm) · [DGG 6-digit LPs](https://web.archive.org/web/20251110192920/https://lee.classite.com/annchen/dgg-lps/dg-6digits-intro.htm) · [Allmusic.com](http://www.allmusic.com) · [Amazon](http://www.amazon.com/) · [Japanese HMV](http://www.hmv.co.jp/) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [DG](http://www.dgclassics.com) · [Sony Classical](http://www.sonyclassical.com) · [Decca & Philips](http://www.deccaclassics.com) · [Chandos](http://www.chandos.co.uk/) · [Gerhardt](http://www.gebhardtmedien.de/) · [Naxos](http://www.naxos.com) · [Preiser](http://www.preiserrecords.at/) · [Music & Arts](http://www.musicandarts.com) · [Andante](http://www.andante.com) · [The Arkivmusic](http://www.arkivmusic.com/classical/main.jsp;jsessionid=7161A2602199E0D142A0C7D48311B361) · [Testament](http://www.testament.co.uk) · [AHRC Research DB](http://charm.cch.kcl.ac.uk/) · [Dismarc DB](http://www.dismarc.org/info/index.html)
+**Recording references**. I consulted my collection, my own discographies, release catalogs, retailer listings and recording databases. [Furtwängler](https://web.archive.org/web/20251110192920/https://lee.classite.com/music/Furtwangler/furtwangler-discography.htm) · [Cluytens](https://web.archive.org/web/20251110192920/https://lee.classite.com/music/Cluytens/discography-cluytens.htm) · [DGG 6-digit LPs](https://web.archive.org/web/20251110192920/https://lee.classite.com/annchen/dgg-lps/dg-6digits-intro.htm) · [Allmusic.com](http://www.allmusic.com) · [Amazon](http://www.amazon.com/) · [Japanese HMV](http://www.hmv.co.jp/) · [Japanese Tower Records](http://www.towerrecords.co.jp) · [EMI](http://www.emiclassics.com) · [DG](http://www.dgclassics.com) · [Sony Classical](http://www.sonyclassical.com) · [Decca & Philips](http://www.deccaclassics.com) · [Chandos](http://www.chandos.co.uk/) · [Gerhardt](http://www.gebhardtmedien.de/) · [Naxos](http://www.naxos.com) · [Preiser](http://www.preiserrecords.at/) · [Music & Arts](http://www.musicandarts.com) · [Andante](http://www.andante.com) · [The Arkivmusic](http://www.arkivmusic.com/classical/main.jsp;jsessionid=7161A2602199E0D142A0C7D48311B361) · [Testament](http://www.testament.co.uk) · [AHRC Research DB](http://charm.cch.kcl.ac.uk/) · [Dismarc DB](http://www.dismarc.org/info/index.html)
 
-**LP references**. Lee consulted LP dealers’ catalogs. [A Classical Records](http://www.classicalrecords.com/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [Mikrokosmos](http://www.mikrokosmos.com/) · [Louis Speichler's Fine Classical Music Records](http://members.aol.com/lourecords/index.html#MUSIC) · [LP King](http://www.lpking.co.kr) · [LP Love](http://www.lplove.com/)
+**LP references**. I consulted LP dealers’ catalogs. [A Classical Records](http://www.classicalrecords.com/) · [Audiophile and Rare Classical LPs](http://www.classical-lps.co.uk/main.htm) · [Mikrokosmos](http://www.mikrokosmos.com/) · [Louis Speichler's Fine Classical Music Records](http://members.aol.com/lourecords/index.html#MUSIC) · [LP King](http://www.lpking.co.kr) · [LP Love](http://www.lplove.com/)
 
-**Contributors and their references**. Lee credits Henry Fogel’s collection, NEGISHI Ken for Karajan material, Edward F. Durbeck III for opera recordings and casts, KON’NO Satoshi for the Josef Krips discography, and OHWAKI Toshio for the Ferenc Fricsay discography and data on Werner Egk. [Henry Fogel's record collections](http://www.henrysrecords.org/) · [Karajan Archive](http://www.karajan.info/) · [The Durbeck archive](http://www.datalogue.info/) · [Josef Krips discography](http://www.geocities.com/Vienna/Studio/2891/krips.htm) · [Ferenc Fricsay discography](http://www5.ocn.ne.jp/~fricsay/Page3.htm) · [Recorded performances of Bruno Walter](http://www.geocities.com/walteriana76/BWrecordsB.htm)
+**Contributors and their references**. My sources include Henry Fogel’s collection, NEGISHI Ken for Karajan material, Edward F. Durbeck III for opera recordings and casts, KON’NO Satoshi for the Josef Krips discography, and OHWAKI Toshio for the Ferenc Fricsay discography and data on Werner Egk. [Henry Fogel's record collections](http://www.henrysrecords.org/) · [Karajan Archive](http://www.karajan.info/) · [The Durbeck archive](http://www.datalogue.info/) · [Josef Krips discography](http://www.geocities.com/Vienna/Studio/2891/krips.htm) · [Ferenc Fricsay discography](http://www5.ocn.ne.jp/~fricsay/Page3.htm) · [Recorded performances of Bruno Walter](http://www.geocities.com/walteriana76/BWrecordsB.htm)
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

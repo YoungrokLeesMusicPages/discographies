@@ -2,11 +2,11 @@
 
 Created 7 July 2003. Last updated 3 April 2016. [Youngrok LEE’s original discography](https://web.archive.org/web/20190215202335/http://lee.classite.com:80/music/Cortot/discography-cortot.htm)
 
-Lee based this catalogue on Farhan Malik’s research with Malik’s approval. He added issue numbers, recording details, and transfers. Lee describes gaps in his coverage of acoustic recordings, the tape era, broadcasts, and smaller labels, and welcomes additions.
+This discography is based on Farhan Malik’s research with his approval. I added issue numbers, recording details, and transfers, but my sources are limited, especially for acoustic recordings, recordings from the tape era, and issues from smaller labels. I welcome additional recording data, broadcast recordings, and rare CDs.
 
 Japanese CD series include EMI TOCE, London POCL and KI, DG POCG and UCCG, Archiv POCA, Philips PHCP, Sony 25DC and SRCR, BMG BVCC, Testament UCCN, and Warner WPCC. Korean issues include DG RG, Decca RD, Philips RP and JC KJCL LPs, JC KJCK tapes, and Sony CCK CDs.
 
-Lee generally excluded issues on Dante/LYS, Iron Needle, and Enterprise. He thanks Farhan Malik, Tom Deacon, and [Mikrokosmos](https://www.mikrokosmos.com/) for hosting.
+I generally excluded issues on Dante/LYS, Iron Needle, and Enterprise. Special thanks to Farhan Malik, Tom Deacon, and [Mikrokosmos](https://www.mikrokosmos.com/) for hosting.
 
 **Composer index**
 
@@ -151,7 +151,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1"></a>1 | 19th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1). |  |
+| <a id="beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1"></a>1 | 19th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [my Casals Trio discography](../Casals%20Trio/#beethoven-trio-for-piano-violin-and-violoncello-no-6-in-b-flat-major-op-97-archduke-rec-1). |  |
 
 <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a"></a>
 
@@ -159,7 +159,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1"></a>1 | 6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1). |  |
+| <a id="beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1"></a>1 | 6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [my Casals Trio discography](../Casals%20Trio/#beethoven-10-variations-on-a-theme-by-ich-bin-der-schneider-kakadu-for-piano-violin-and-violoncello-in-g-major-op-121a-rec-1). |  |
 
 <a id="beethoven-piano-sonata-no-8-in-c-minor-op-13-pathetique"></a>
 
@@ -227,7 +227,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-conducting-rec-1"></a>1 | 10,11th May 1929, Palau de la Musica Catalana, Barcelona | **With**: Jacques Thibaud(vn), Pablo Casals(vc) / Orquesta Pau Casals, Barcelona<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-rec-1). |  |
+| <a id="brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-conducting-rec-1"></a>1 | 10,11th May 1929, Palau de la Musica Catalana, Barcelona | **With**: Jacques Thibaud(vn), Pablo Casals(vc) / Orquesta Pau Casals, Barcelona<br>**Note**: See [my Casals Trio discography](../Casals%20Trio/#brahms-concerto-for-violin-and-violoncello-in-a-minor-op-102-rec-1). |  |
 
 <a id="brahms-wiegenlied-op-49-4-arr-cortot"></a>
 
@@ -748,7 +748,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="faure-suite-dolly-berceuse-rec-1"></a>1 | 20th Jan. 1925, Camden, New Jersey | transferring from 78s ; Ward Marston(Biddulph)<br>**Note**: Lee also lists Victor 74670 here. Its matrix C 23703 belongs to Liszt’s Hungarian Rhapsody No. 2. See the [Cortot Archives matrix documentation](https://www.cortotarchives.org/recordings/51) and the [Liszt entry](#liszt-hungarian-rhapsodies-rec-2). The [Dolly recording record](https://www.cortotarchives.org/recordings/69) identifies matrix B 31687. | **78s**: Victor(unissued) - B 31687-2<br>**LP**: Everest X-308<br>**CD**: Biddulph LAB 014~15(2 set) |
+| <a id="faure-suite-dolly-berceuse-rec-1"></a>1 | 20th Jan. 1925, Camden, New Jersey | transferring from 78s ; Ward Marston(Biddulph)<br>**Note**: The original catalogue also lists Victor 74670 here. Its matrix C 23703 belongs to Liszt’s Hungarian Rhapsody No. 2. See the [Cortot Archives matrix documentation](https://www.cortotarchives.org/recordings/51) and the [Liszt entry](#liszt-hungarian-rhapsodies-rec-2). The [Dolly recording record](https://www.cortotarchives.org/recordings/69) identifies matrix B 31687. | **78s**: Victor(unissued) - B 31687-2<br>**LP**: Everest X-308<br>**CD**: Biddulph LAB 014~15(2 set) |
 
 <a id="faure-berceaux"></a>
 
@@ -802,7 +802,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="franck-prelude-aria-and-finale-m-23-rec-1"></a>1 | 8th Mar. 1932, Studio No.3, Abbey Road, London | transferring from 78s ; Ward Marston(Biddulph)<br>**Note**: Lee lists Naxos 8.110613 for this recording. The [publisher’s track list](https://www.naxos.com/CatalogueDetail/?id=8.110613) includes Franck’s Symphonic Variations and omits the Prelude, Aria and Finale. | **78s**: HMV DB 1695~97 - 2B 849~54<br>**LP**: Pathé-Marconi 2C 061 01354 / 2902671(Références)<br>**CD**: EMI 7049072(40 set) , Philips 456 754-2(2 set), Biddulph LAB 027, Andante, Timpani 4C 4017, Shinseido SGR-8108 |
+| <a id="franck-prelude-aria-and-finale-m-23-rec-1"></a>1 | 8th Mar. 1932, Studio No.3, Abbey Road, London | transferring from 78s ; Ward Marston(Biddulph)<br>**Note**: The original catalogue lists Naxos 8.110613 for this recording. The [publisher’s track list](https://www.naxos.com/CatalogueDetail/?id=8.110613) includes Franck’s Symphonic Variations and omits the Prelude, Aria and Finale. | **78s**: HMV DB 1695~97 - 2B 849~54<br>**LP**: Pathé-Marconi 2C 061 01354 / 2902671(Références)<br>**CD**: EMI 7049072(40 set) , Philips 456 754-2(2 set), Biddulph LAB 027, Andante, Timpani 4C 4017, Shinseido SGR-8108 |
 | <a id="franck-prelude-aria-and-finale-m-23-rec-2"></a>2 | 14th Oct. 1947, Studio No.3, Abbey Road, London | **Note**: Of 6 sides of 78s, 2nd one is missing. APR & EMI compensated it by the 1932 version. | **78s**: HMV(unissued) - 2EA 12426-1, 12428~31(-1,1,1,1), 2B 850-6<br>**CD**: EMI 7049072(40 set) , APR 5572 |
 
 <a id="handel"></a>
@@ -827,7 +827,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1"></a>1 | 20th Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1). |  |
+| <a id="haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1"></a>1 | 20th Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [my Casals Trio discography](../Casals%20Trio/#haydn-f-j-trio-for-piano-violin-and-violoncello-no-25-in-g-major-hob-xv-17-gypsy-rec-1). |  |
 
 <a id="liszt"></a>
 
@@ -933,7 +933,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1"></a>1 | 20, 21st Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1). |  |
+| <a id="mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1"></a>1 | 20, 21st Jun. 1927, Large Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [my Casals Trio discography](../Casals%20Trio/#mendelssohn-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-49-rec-1). |  |
 
 <a id="mendelssohn-variations-serieuse-op-54"></a>
 
@@ -1089,7 +1089,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1"></a>1 | 5,6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1). |  |
+| <a id="schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1"></a>1 | 5,6th Jul. 1926, Kingsway Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [my Casals Trio discography](../Casals%20Trio/#schubert-trio-for-piano-violin-and-violoncello-no-1-in-b-flat-major-d-898-rec-1). |  |
 
 <a id="schubert-impromptus-in-b-flat-major-d-935-3"></a>
 
@@ -1105,7 +1105,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="schubert-moments-musicaux-no-3-in-f-minor-d-780-3-rec-1"></a>1 | 1940~41 | **Note**: In the F.Malik's discography, only 1952 & 1954 recordings exist. Toshiba date(1940~41) may be wrong,<br>**Note**: Lee questions the Toshiba date. [Vasileios Rakitzis’s study](https://openaccess.city.ac.uk/id/eprint/16965/1/Rakitzis%2C%20Vasileios.pdf#page=366) documents the 1952 Tokyo and 1954 London recordings. | **CD**: Toshiba TOCE-7891~97(7 set) |
+| <a id="schubert-moments-musicaux-no-3-in-f-minor-d-780-3-rec-1"></a>1 | 1940~41 | **Note**: In the F.Malik's discography, only 1952 & 1954 recordings exist. Toshiba date(1940~41) may be wrong,<br>**Note**: The original catalogue questions the Toshiba date. [Vasileios Rakitzis’s study](https://openaccess.city.ac.uk/id/eprint/16965/1/Rakitzis%2C%20Vasileios.pdf#page=366) documents the 1952 Tokyo and 1954 London recordings. | **CD**: Toshiba TOCE-7891~97(7 set) |
 | <a id="schubert-moments-musicaux-no-3-in-f-minor-d-780-3-rec-2"></a>2 | 1,3rd Dec. 1952, Japan Victor Studio, Tokyo |  | **LP**: Toshiba LS 2029 / LS 105<br>**CD**: EMI 7049072(40 set) , RCA BVCC-37439(2 set; JP), Shinseido SGR-8114 |
 | <a id="schubert-moments-musicaux-no-3-in-f-minor-d-780-3-rec-3"></a>3 | 30th Jun. 1954, Studio No.3, Abbey Road Studio, London |  | **LP**: HMV ALP 1197 , Pathé-Marconi FALP 349<br>**CD**: EMI 7049072(40 set) , Shinseido SGR-8111 |
 
@@ -1151,7 +1151,7 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 |  | recording | details | releases |
 | --- | --- | --- | --- |
-| <a id="schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1"></a>1 | 15,18th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [Lee’s Casals Trio discography](../Casals%20Trio/#schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1). |  |
+| <a id="schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1"></a>1 | 15,18th Nov. & 3rd Dec. 1928, Small Queen's Hall, London | **With**: Jacques Thibaud(vn), Pablo Casals(vc)<br>**Note**: See [my Casals Trio discography](../Casals%20Trio/#schumann-trio-for-piano-violin-and-violoncello-no-1-in-d-minor-op-63-rec-1). |  |
 
 <a id="schumann-carnaval-op-9"></a>
 
@@ -1343,10 +1343,10 @@ W: [Wagner](#wagner) - [Weber](#weber)
 
 **References and acknowledgements**
 
-Lee consulted his own records, label and specialist dealer catalogues, and the Fricsay discography. He credits Tom Deacon for the Shinseido series, Eric Derom for the 1944 Mengelberg performance, Benoit Devos and Daniel Leech-Wilkinson for information on reissues, Yoshikuni Hoshino for Tahra’s Beethoven First Concerto, Jun-Pil Hwang for Brandenburg documentation, Kiseok Hwang for several CD editions, Yukihiro Kato for Opus Kura, and Miguel Montfort for the Litvinne recordings. He thanks J. L. for corrections and additions.
+I consulted my own records, label and specialist dealer catalogues, and the Fricsay discography. I thank Tom Deacon for the Shinseido series, Eric Derom for the 1944 Mengelberg performance, Benoit Devos and Daniel Leech-Wilkinson for information on reissues, Yoshikuni Hoshino for Tahra’s Beethoven First Concerto, Jun-Pil Hwang for Brandenburg documentation, Kiseok Hwang for several CD editions, Yukihiro Kato for Opus Kura, and Miguel Montfort for the Litvinne recordings. I thank J. L. for corrections and additions.
 
 Copyright © 2003–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing, copying, or quoting these materials.
+Links are welcome, but please get my approval before reusing, copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

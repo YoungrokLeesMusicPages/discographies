@@ -143,6 +143,10 @@ Producer/Engineer ; James Walker/Gil Went(monaural), James Brown(stereo)
 - Preserve catalog numbers as written unless a normalization rule has been
   explicitly agreed.
 - Preserve source wording in notes when it affects meaning.
+- Preserve the original authorial voice in Lee’s editorial comments, source
+  lists, acknowledgements, and reuse notice. Retain first-person wording
+  such as `I`, `my`, and `me` wherever the source uses it. Keep author
+  attribution and credits to other compilers in their appropriate voice.
 - Do not silently resolve uncertain source data. Keep uncertainty visible in the
   relevant field or `notes`.
 - Keep artist and contributor names as the source gives them unless a clear
@@ -217,7 +221,7 @@ Use the repository rights notice style:
 ```text
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing,
+Links are welcome, but please get my approval before reusing,
 copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com

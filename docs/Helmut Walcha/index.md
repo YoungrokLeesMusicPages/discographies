@@ -694,7 +694,7 @@ cf. to see the various Archiv issues, see [http://fischer.egloos.com/4047529](ht
 
 Copyright © 1999–present, Youngrok LEE.
 
-Links are welcome, but please get approval from Youngrok LEE before reusing,
+Links are welcome, but please get my approval before reusing,
 copying, or quoting these materials.
 
 Contact: youngrok.lee_at_gmail.com
