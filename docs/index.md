@@ -9,7 +9,7 @@ recording variants.
 
 The [complete Discographies directory](https://twirl.github.io/Discographies/) also lists discographies from other sources.
 
-[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ## B {#letter-b}
 
@@ -43,6 +43,10 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 ## H {#letter-h}
 
 - [Ernst Haefliger](Ernst%20Haefliger/) — **Preserved here**
+
+## J {#letter-j}
+
+- [Antonio Janigro](Antonio%20Janigro/) — **Preserved here** · **External source** · [Bach Cantatas Website, vocal works discography](https://bach-cantatas.com/Performers/Janigro.htm)
 
 ## K {#letter-k}
 
