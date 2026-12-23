@@ -82,6 +82,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 ## T {#letter-t}
 
 - [Jacques Thibaud](Jacques%20Thibaud/) — **Preserved here**
+- [Paul Tortelier](Paul%20Tortelier/) — **Preserved here** · **External sources** · [Discophage, partial EMI discography](https://discophage.com/paul-tortelier-the-great-emi-recordings-20-cds-emi-6-88627-2-2010/) · [Bach Cantatas Website, instrumental works discography](https://www.bach-cantatas.com/NVP/Tortelier-P.htm)
 
 ## W {#letter-w}
 
