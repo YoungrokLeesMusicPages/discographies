@@ -77,6 +77,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 - [Tullio Serafin](Tullio%20Serafin/) — **Preserved here**
 - [Rudolf Serkin](Rudolf%20Serkin/) — **Preserved here**
 - [Cesare Siepi](Cesare%20Siepi/) — **Preserved here**
+- [Smetana String Quartet](Smetana%20String%20Quartet/) — **Preserved here** · **External source** · [Smetana Quartet, repertoire and recordings](https://www.smetanaquartet.com/en/records/repertoire/)
 - [János Starker](J%C3%A1nos%20Starker/) — **Preserved here**
 
 ## T {#letter-t}
