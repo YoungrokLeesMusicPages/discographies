@@ -23,6 +23,7 @@ The [complete Discographies directory](https://twirl.github.io/Discographies/) a
 - [André Cluytens](Andr%C3%A9%20Cluytens/) — **Preserved here**
 - [Fernando Corena](Fernando%20Corena/) — **Preserved here**
 - [Alfred Cortot](Alfred%20Cortot/) — **Preserved here** · **External source** · [Alfred Cortot Archives](https://www.cortotarchives.org/recordings)
+- [Clifford Curzon](Clifford%20Curzon/) — **Preserved here** · **External source** · [Classical Pianists](https://classical-pianists.net/ix/clifford-curzon/chronology/)
 
 ## D {#letter-d}
 
